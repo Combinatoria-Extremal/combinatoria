@@ -556,6 +556,21 @@
     ],
     "doi:10.1016/s0166-218x(03)00372-x": [
       "caminhos"
+    ],
+    "arxiv:2612.17292": [
+      "extremal"
+    ],
+    "arxiv:2612.15401": [
+      "ramsey",
+      "enumeracao"
+    ],
+    "arxiv:2612.11595": [
+      "aleatorios",
+      "enumeracao"
+    ],
+    "arxiv:2612.07914": [
+      "aleatorios",
+      "enumeracao"
     ]
   }
 }

@@ -1557,18 +1557,24 @@
       "id": "author:César Bispo",
       "name": "César Bispo",
       "papers": [
-        "arxiv:2608.17300"
+        "arxiv:2608.17300",
+        "arxiv:2612.17292"
       ],
       "links": {
         "guilherme-mota": [
-          "arxiv:2608.17300"
+          "arxiv:2608.17300",
+          "arxiv:2612.17292"
+        ],
+        "walner-mendonca": [
+          "arxiv:2612.17292"
         ]
       },
       "variants": [
+        "Cesar Bispo",
         "César Bispo"
       ],
-      "paperCount": 1,
-      "facultyConnectionCount": 1
+      "paperCount": 2,
+      "facultyConnectionCount": 2
     },
     {
       "id": "author:Damian Reding",
@@ -2655,9 +2661,13 @@
         "arxiv:2306.01728",
         "arxiv:2406.09361",
         "arxiv:2509.22629",
-        "arxiv:2609.05384"
+        "arxiv:2609.05384",
+        "arxiv:2612.15401"
       ],
       "links": {
+        "guilherme-mota": [
+          "arxiv:2612.15401"
+        ],
         "lucas-aragao": [
           "arxiv:2306.01728",
           "arxiv:2509.22629"
@@ -2665,7 +2675,8 @@
         "marcelo-campos": [
           "arxiv:2406.09361",
           "arxiv:2509.22629",
-          "arxiv:2609.05384"
+          "arxiv:2609.05384",
+          "arxiv:2612.15401"
         ],
         "mauricio-collares": [
           "arxiv:2306.01728"
@@ -2674,8 +2685,8 @@
       "variants": [
         "Gabriel Dahia"
       ],
-      "paperCount": 4,
-      "facultyConnectionCount": 3
+      "paperCount": 5,
+      "facultyConnectionCount": 4
     },
     {
       "id": "author:Gabriel Dias do Couto",
@@ -4088,9 +4099,13 @@
         "arxiv:2403.13742",
         "arxiv:2406.09361",
         "arxiv:2509.22629",
-        "arxiv:2609.05384"
+        "arxiv:2609.05384",
+        "arxiv:2612.15401"
       ],
       "links": {
+        "guilherme-mota": [
+          "arxiv:2612.15401"
+        ],
         "lucas-aragao": [
           "arxiv:2212.06802",
           "arxiv:2306.01728",
@@ -4100,7 +4115,8 @@
         "marcelo-campos": [
           "arxiv:2406.09361",
           "arxiv:2509.22629",
-          "arxiv:2609.05384"
+          "arxiv:2609.05384",
+          "arxiv:2612.15401"
         ],
         "mauricio-collares": [
           "arxiv:2212.06802",
@@ -4119,8 +4135,8 @@
       "variants": [
         "João Pedro Marciano"
       ],
-      "paperCount": 6,
-      "facultyConnectionCount": 6
+      "paperCount": 7,
+      "facultyConnectionCount": 7
     },
     {
       "id": "author:João Pedro de Souza",
@@ -6461,20 +6477,25 @@
       "papers": [
         "arxiv:1107.1410",
         "arxiv:1712.07179",
-        "arxiv:2504.00964"
+        "arxiv:2504.00964",
+        "arxiv:2612.11595"
       ],
       "links": {
+        "marcelo-campos": [
+          "arxiv:2612.11595"
+        ],
         "rob-morris": [
           "arxiv:1107.1410",
           "arxiv:1712.07179",
-          "arxiv:2504.00964"
+          "arxiv:2504.00964",
+          "arxiv:2612.11595"
         ]
       },
       "variants": [
         "Oliver Riordan"
       ],
-      "paperCount": 3,
-      "facultyConnectionCount": 1
+      "paperCount": 4,
+      "facultyConnectionCount": 2
     },
     {
       "id": "author:Omid Amini",
@@ -6614,7 +6635,8 @@
         "arxiv:2008.01031",
         "arxiv:2304.01846",
         "arxiv:2411.14566",
-        "arxiv:2510.03084"
+        "arxiv:2510.03084",
+        "arxiv:2612.11595"
       ],
       "links": {
         "guilherme-mota": [
@@ -6622,6 +6644,12 @@
           "arxiv:2304.01846",
           "arxiv:2411.14566",
           "arxiv:2510.03084"
+        ],
+        "marcelo-campos": [
+          "arxiv:2612.11595"
+        ],
+        "rob-morris": [
+          "arxiv:2612.11595"
         ],
         "yoshiharu-kohayakawa": [
           "arxiv:1806.01676",
@@ -6635,8 +6663,8 @@
       "variants": [
         "Patrick Morris"
       ],
-      "paperCount": 6,
-      "facultyConnectionCount": 2
+      "paperCount": 7,
+      "facultyConnectionCount": 4
     },
     {
       "id": "author:Paul Balister",
@@ -8692,18 +8720,22 @@
       "id": "author:Xinbu Cheng",
       "name": "Xinbu Cheng",
       "papers": [
-        "arxiv:2605.21471"
+        "arxiv:2605.21471",
+        "arxiv:2612.07914"
       ],
       "links": {
         "lucas-aragao": [
           "arxiv:2605.21471"
+        ],
+        "marcelo-campos": [
+          "arxiv:2612.07914"
         ]
       },
       "variants": [
         "Xinbu Cheng"
       ],
-      "paperCount": 1,
-      "facultyConnectionCount": 1
+      "paperCount": 2,
+      "facultyConnectionCount": 2
     },
     {
       "id": "author:Yahya Ould Hamidoune",
@@ -9140,6 +9172,8 @@
         "arxiv:2511.12781",
         "arxiv:2604.04115",
         "arxiv:2609.09355",
+        "arxiv:2612.15401",
+        "arxiv:2612.17292",
         "doi:10.1002/jgt.22150",
         "doi:10.1016/j.disc.2015.04.018",
         "doi:10.1016/j.ejc.2014.02.004",
@@ -9167,7 +9201,8 @@
           "arxiv:2201.05106"
         ],
         "marcelo-campos": [
-          "arxiv:2209.03339"
+          "arxiv:2209.03339",
+          "arxiv:2612.15401"
         ],
         "mauricio-collares": [
           "arxiv:1811.03080",
@@ -9199,7 +9234,8 @@
           "arxiv:1907.03466",
           "arxiv:2006.14469",
           "arxiv:2201.05106",
-          "arxiv:2511.02963"
+          "arxiv:2511.02963",
+          "arxiv:2612.17292"
         ],
         "yoshiharu-kohayakawa": [
           "arxiv:1602.08782",
@@ -9231,7 +9267,7 @@
         "Guilherme O. Mota",
         "Guilherme Oliveira Mota"
       ],
-      "paperCount": 35,
+      "paperCount": 37,
       "facultyConnectionCount": 14
     },
     {
@@ -9353,11 +9389,14 @@
         "arxiv:2303.09521",
         "arxiv:2410.17197",
         "arxiv:2509.22629",
-        "arxiv:2609.28455"
+        "arxiv:2609.28455",
+        "arxiv:2612.11595",
+        "arxiv:2612.15401"
       ],
       "links": {
         "guilherme-mota": [
-          "arxiv:2209.03339"
+          "arxiv:2209.03339",
+          "arxiv:2612.15401"
         ],
         "lucas-aragao": [
           "arxiv:2509.22629"
@@ -9372,7 +9411,8 @@
           "arxiv:2206.11227",
           "arxiv:2303.09521",
           "arxiv:2410.17197",
-          "arxiv:2609.28455"
+          "arxiv:2609.28455",
+          "arxiv:2612.11595"
         ],
         "simon-griffiths": [
           "arxiv:2303.09521",
@@ -9384,7 +9424,7 @@
         "Marcelo Campos",
         "Marcelo Soares Campos"
       ],
-      "paperCount": 8,
+      "paperCount": 10,
       "facultyConnectionCount": 5
     },
     {
@@ -9546,7 +9586,8 @@
         "arxiv:2212.06802",
         "arxiv:2303.09521",
         "arxiv:2410.17197",
-        "arxiv:2609.28455"
+        "arxiv:2609.28455",
+        "arxiv:2612.11595"
       ],
       "links": {
         "guilherme-mota": [
@@ -9561,7 +9602,8 @@
           "arxiv:2206.11227",
           "arxiv:2303.09521",
           "arxiv:2410.17197",
-          "arxiv:2609.28455"
+          "arxiv:2609.28455",
+          "arxiv:2612.11595"
         ],
         "mauricio-collares": [
           "arxiv:1310.3236",
@@ -9599,7 +9641,7 @@
       "variants": [
         "Robert Morris"
       ],
-      "paperCount": 21,
+      "paperCount": 22,
       "facultyConnectionCount": 7
     },
     {
@@ -9812,14 +9854,16 @@
         "arxiv:2201.05106",
         "arxiv:2403.13742",
         "arxiv:2511.02963",
-        "arxiv:2608.17996"
+        "arxiv:2608.17996",
+        "arxiv:2612.17292"
       ],
       "links": {
         "guilherme-mota": [
           "arxiv:1907.03466",
           "arxiv:2006.14469",
           "arxiv:2201.05106",
-          "arxiv:2511.02963"
+          "arxiv:2511.02963",
+          "arxiv:2612.17292"
         ],
         "lucas-aragao": [
           "arxiv:2403.13742"
@@ -9849,7 +9893,7 @@
       "variants": [
         "Walner Mendonça"
       ],
-      "paperCount": 6,
+      "paperCount": 7,
       "facultyConnectionCount": 7
     },
     {
@@ -10256,6 +10300,10 @@
     "arxiv:2610.20577",
     "arxiv:2611.05254",
     "arxiv:2611.06886",
+    "arxiv:2612.07914",
+    "arxiv:2612.11595",
+    "arxiv:2612.15401",
+    "arxiv:2612.17292",
     "arxiv:math/0610089",
     "arxiv:math/0702350",
     "arxiv:math/0702351",
@@ -10397,7 +10445,7 @@
     "doi:10.5902/2179460x64895",
     "doi:10.5902/2179460x66864"
   ],
-  "pairCount": 679,
+  "pairCount": 686,
   "facultyCount": 19,
-  "catalogueCount": 437
+  "catalogueCount": 441
 }

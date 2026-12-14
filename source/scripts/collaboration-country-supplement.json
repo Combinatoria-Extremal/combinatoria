@@ -1442,8 +1442,8 @@
       ],
       "Pedro Araújo": [
         {
-          "country": "CZ",
-          "name": "Czech Technical University in Prague"
+          "country": "BR",
+          "name": "Universidade Federal de Pernambuco"
         }
       ],
       "Simon Griffiths": [
@@ -1453,7 +1453,7 @@
         }
       ]
     },
-    "source": "https://arxiv.org/pdf/2310.11661"
+    "source": "https://arxiv.org/pdf/2310.11661v6"
   },
   "arxiv:2312.10026": {
     "institutions": {
@@ -2609,6 +2609,104 @@
       ]
     },
     "source": "https://arxiv.org/pdf/2611.06886"
+  },
+  "arxiv:2612.07914": {
+    "institutions": {
+      "Marcelo Campos": [
+        {
+          "country": "BR",
+          "name": "Instituto de Matemática Pura e Aplicada"
+        }
+      ],
+      "Xinbu Cheng": [
+        {
+          "country": "BR",
+          "name": "Instituto de Matemática Pura e Aplicada"
+        }
+      ]
+    },
+    "source": "https://arxiv.org/pdf/2612.07914"
+  },
+  "arxiv:2612.11595": {
+    "institutions": {
+      "Marcelo Campos": [
+        {
+          "country": "BR",
+          "name": "Instituto de Matemática Pura e Aplicada"
+        }
+      ],
+      "Oliver Riordan": [
+        {
+          "country": "GB",
+          "name": "University of Oxford"
+        }
+      ],
+      "Patrick Morris": [
+        {
+          "country": "ES",
+          "name": "Universitat Politècnica de Catalunya"
+        }
+      ],
+      "Robert Morris": [
+        {
+          "country": "BR",
+          "name": "Instituto de Matemática Pura e Aplicada"
+        }
+      ]
+    },
+    "source": "https://arxiv.org/pdf/2612.11595"
+  },
+  "arxiv:2612.15401": {
+    "institutions": {
+      "Gabriel Dahia": [
+        {
+          "country": "CH",
+          "name": "École Polytechnique Fédérale de Lausanne"
+        }
+      ],
+      "Guilherme O. Mota": [
+        {
+          "country": "BR",
+          "name": "Universidade de São Paulo"
+        }
+      ],
+      "João Pedro Marciano": [
+        {
+          "country": "BR",
+          "name": "Instituto de Matemática Pura e Aplicada"
+        }
+      ],
+      "Marcelo Campos": [
+        {
+          "country": "BR",
+          "name": "Instituto de Matemática Pura e Aplicada"
+        }
+      ]
+    },
+    "source": "https://arxiv.org/pdf/2612.15401"
+  },
+  "arxiv:2612.17292": {
+    "institutions": {
+      "Cesar Bispo": [
+        {
+          "country": "BR",
+          "name": "Universidade de São Paulo"
+        }
+      ],
+      "Guilherme Oliveira Mota": [
+        {
+          "country": "BR",
+          "name": "Universidade de São Paulo"
+        }
+      ],
+      "Walner Mendonça": [
+        {
+          "country": "BR",
+          "name": "Universidade Federal do Ceará"
+        }
+      ]
+    },
+    "source": "https://arxiv.org/pdf/2612.17292"
   },
   "arxiv:math/0702350": {
     "authorSources": {

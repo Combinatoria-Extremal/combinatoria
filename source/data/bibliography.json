@@ -1,4 +1,10 @@
 {
+  "arxiv:2310.11661": {
+    "bibtex": "@article{ec-1ceb0d05eb9f5618c1a679beb4f965f84cbc3e3b3c9c688b087b38f6946edf08,\n  author = {Ara{\\'u}jo, Pedro and Griffiths, Simon and {\\v{S}}ileikis, Matas and Warnke, Lutz},\n  title = {{Extreme local statistics in random graphs: maximum tree extension counts}},\n  journal = {Random Structures \\& Algorithms},\n  volume = {69},\n  number = {4},\n  year = {2026},\n  pages = {e70096},\n  doi = {10.1002/rsa.70096},\n  url = {https://doi.org/10.1002/rsa.70096},\n  eprint = {2310.11661},\n  archivePrefix = {arXiv}\n}\n",
+    "key": "ec-1ceb0d05eb9f5618c1a679beb4f965f84cbc3e3b3c9c688b087b38f6946edf08",
+    "source": "Crossref",
+    "sourceUrl": "https://api.crossref.org/works/10.1002/rsa.70096"
+  },
   "arxiv:2511.12781": {
     "bibtex": "@article {MR5043695,\n    AUTHOR = {Fernandes, Cristina G. and Hoppen, Carlos and Kontogeorgiou,\n              George and Mota, Guilherme Oliveira and Peng, Danni},\n     TITLE = {{Separating path systems for cubic graphs and for complete\n              bipartite graphs}},\n   JOURNAL = {Discrete Math.},\n  FJOURNAL = {Discrete Mathematics},\n    VOLUME = {349},\n      YEAR = {2026},\n    NUMBER = {9},\n     PAGES = {Paper No. 115100, 7},\n      ISSN = {0012-365X,1872-681X},\n   MRCLASS = {05C70 (05C38)},\n  MRNUMBER = {5043695},\nMRREVIEWER = {Anna\\ O.\\ Ivanova},\n       DOI = {10.1016/j.disc.2026.115100},\n       URL = {https://doi.org/10.1016/j.disc.2026.115100},\n    eprint = {2511.12781},\n    archivePrefix = {arXiv}\n}\n",
     "key": "MR5043695",

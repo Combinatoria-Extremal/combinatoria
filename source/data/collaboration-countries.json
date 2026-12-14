@@ -49,7 +49,7 @@
       ]
     },
     "BR": {
-      "count": 241,
+      "count": 245,
       "papers": [
         "arxiv:1003.0890",
         "arxiv:1007.3767",
@@ -218,6 +218,10 @@
         "arxiv:2609.28455",
         "arxiv:2611.05254",
         "arxiv:2611.06886",
+        "arxiv:2612.07914",
+        "arxiv:2612.11595",
+        "arxiv:2612.15401",
+        "arxiv:2612.17292",
         "doi:10.1002/jgt.22150",
         "doi:10.1002/jgt.22165",
         "doi:10.1002/jgt.22686",
@@ -328,7 +332,7 @@
       ]
     },
     "CH": {
-      "count": 11,
+      "count": 12,
       "papers": [
         "arxiv:0911.3969",
         "arxiv:1010.3326",
@@ -338,6 +342,7 @@
         "arxiv:1903.04541",
         "arxiv:2410.17197",
         "arxiv:2609.05384",
+        "arxiv:2612.15401",
         "doi:10.1016/j.jctb.2006.03.004",
         "doi:10.1073/pnas.1804484115",
         "doi:10.37236/756"
@@ -473,7 +478,7 @@
       ]
     },
     "ES": {
-      "count": 12,
+      "count": 13,
       "papers": [
         "arxiv:1910.12835",
         "arxiv:2108.06253",
@@ -486,6 +491,7 @@
         "arxiv:2510.03084",
         "arxiv:2606.24739",
         "arxiv:2607.29336",
+        "arxiv:2612.11595",
         "arxiv:math/0702369"
       ]
     },
@@ -528,7 +534,7 @@
       ]
     },
     "GB": {
-      "count": 108,
+      "count": 109,
       "papers": [
         "arxiv:0806.4485",
         "arxiv:0905.1942",
@@ -615,6 +621,7 @@
         "arxiv:2607.29336",
         "arxiv:2609.14834",
         "arxiv:2610.20577",
+        "arxiv:2612.11595",
         "arxiv:math/0702350",
         "arxiv:math/0702351",
         "arxiv:math/0702352",
@@ -930,12 +937,12 @@
     }
   },
   "coverage": {
-    "cataloguePapers": 437,
-    "coauthorAuthorships": 1244,
-    "completeJointPapers": 421,
-    "jointPapers": 421,
-    "mappedCoauthorAuthorships": 1244,
-    "mappedJointPapers": 421
+    "cataloguePapers": 441,
+    "coauthorAuthorships": 1256,
+    "completeJointPapers": 425,
+    "jointPapers": 425,
+    "mappedCoauthorAuthorships": 1256,
+    "mappedJointPapers": 425
   },
   "papers": {
     "arxiv:0709.3126": {
@@ -11820,7 +11827,7 @@
           "LT"
         ],
         "Pedro Araújo": [
-          "CZ"
+          "BR"
         ],
         "Simon Griffiths": [
           "BR"
@@ -11845,8 +11852,8 @@
         ],
         "Pedro Araújo": [
           {
-            "country": "CZ",
-            "name": "Czech Technical University in Prague"
+            "country": "BR",
+            "name": "Universidade Federal de Pernambuco"
           }
         ],
         "Simon Griffiths": [
@@ -11856,7 +11863,7 @@
           }
         ]
       },
-      "source": "https://arxiv.org/pdf/2310.11661"
+      "source": "https://arxiv.org/pdf/2310.11661v6"
     },
     "arxiv:2311.15346": {
       "authors": {
@@ -15119,6 +15126,151 @@
         ]
       },
       "source": "https://arxiv.org/pdf/2611.06886"
+    },
+    "arxiv:2612.07914": {
+      "authors": {
+        "Marcelo Campos": [
+          "BR"
+        ],
+        "Xinbu Cheng": [
+          "BR"
+        ]
+      },
+      "institutions": {
+        "Marcelo Campos": [
+          {
+            "country": "BR",
+            "name": "Instituto de Matemática Pura e Aplicada"
+          }
+        ],
+        "Xinbu Cheng": [
+          {
+            "country": "BR",
+            "name": "Instituto de Matemática Pura e Aplicada"
+          }
+        ]
+      },
+      "source": "https://arxiv.org/pdf/2612.07914"
+    },
+    "arxiv:2612.11595": {
+      "authors": {
+        "Marcelo Campos": [
+          "BR"
+        ],
+        "Oliver Riordan": [
+          "GB"
+        ],
+        "Patrick Morris": [
+          "ES"
+        ],
+        "Robert Morris": [
+          "BR"
+        ]
+      },
+      "institutions": {
+        "Marcelo Campos": [
+          {
+            "country": "BR",
+            "name": "Instituto de Matemática Pura e Aplicada"
+          }
+        ],
+        "Oliver Riordan": [
+          {
+            "country": "GB",
+            "name": "University of Oxford"
+          }
+        ],
+        "Patrick Morris": [
+          {
+            "country": "ES",
+            "name": "Universitat Politècnica de Catalunya"
+          }
+        ],
+        "Robert Morris": [
+          {
+            "country": "BR",
+            "name": "Instituto de Matemática Pura e Aplicada"
+          }
+        ]
+      },
+      "source": "https://arxiv.org/pdf/2612.11595"
+    },
+    "arxiv:2612.15401": {
+      "authors": {
+        "Gabriel Dahia": [
+          "CH"
+        ],
+        "Guilherme O. Mota": [
+          "BR"
+        ],
+        "João Pedro Marciano": [
+          "BR"
+        ],
+        "Marcelo Campos": [
+          "BR"
+        ]
+      },
+      "institutions": {
+        "Gabriel Dahia": [
+          {
+            "country": "CH",
+            "name": "École Polytechnique Fédérale de Lausanne"
+          }
+        ],
+        "Guilherme O. Mota": [
+          {
+            "country": "BR",
+            "name": "Universidade de São Paulo"
+          }
+        ],
+        "João Pedro Marciano": [
+          {
+            "country": "BR",
+            "name": "Instituto de Matemática Pura e Aplicada"
+          }
+        ],
+        "Marcelo Campos": [
+          {
+            "country": "BR",
+            "name": "Instituto de Matemática Pura e Aplicada"
+          }
+        ]
+      },
+      "source": "https://arxiv.org/pdf/2612.15401"
+    },
+    "arxiv:2612.17292": {
+      "authors": {
+        "Cesar Bispo": [
+          "BR"
+        ],
+        "Guilherme Oliveira Mota": [
+          "BR"
+        ],
+        "Walner Mendonça": [
+          "BR"
+        ]
+      },
+      "institutions": {
+        "Cesar Bispo": [
+          {
+            "country": "BR",
+            "name": "Universidade de São Paulo"
+          }
+        ],
+        "Guilherme Oliveira Mota": [
+          {
+            "country": "BR",
+            "name": "Universidade de São Paulo"
+          }
+        ],
+        "Walner Mendonça": [
+          {
+            "country": "BR",
+            "name": "Universidade Federal do Ceará"
+          }
+        ]
+      },
+      "source": "https://arxiv.org/pdf/2612.17292"
     },
     "arxiv:math/0610089": {
       "authors": {

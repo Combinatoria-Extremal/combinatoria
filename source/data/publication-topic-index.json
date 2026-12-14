@@ -1,5 +1,36 @@
 {
   "papers": {
+    "arxiv:2612.17292": {
+      "topics": [
+        "extremal"
+      ],
+      "msc": [],
+      "method": "reviewed"
+    },
+    "arxiv:2612.15401": {
+      "topics": [
+        "ramsey",
+        "enumeracao"
+      ],
+      "msc": [],
+      "method": "reviewed"
+    },
+    "arxiv:2612.11595": {
+      "topics": [
+        "aleatorios",
+        "enumeracao"
+      ],
+      "msc": [],
+      "method": "reviewed"
+    },
+    "arxiv:2612.07914": {
+      "topics": [
+        "aleatorios",
+        "enumeracao"
+      ],
+      "msc": [],
+      "method": "reviewed"
+    },
     "arxiv:2611.06886": {
       "topics": [
         "ramsey"
@@ -4706,17 +4737,17 @@
     }
   },
   "counts": {
-    "ramsey": 74,
-    "aleatorios": 163,
+    "ramsey": 75,
+    "aleatorios": 165,
     "processos": 43,
-    "extremal": 82,
+    "extremal": 83,
     "coloracoes": 63,
     "caminhos": 75,
     "estrutura": 112,
     "algebra": 34,
     "algoritmos": 76,
     "aditiva": 39,
-    "enumeracao": 57,
+    "enumeracao": 60,
     "geometria": 13
   }
 }

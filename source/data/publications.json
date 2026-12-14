@@ -1,6 +1,103 @@
 {
-  "updated": "2026-11-07",
+  "updated": "2026-12-13",
   "papers": [
+    {
+      "id": "arxiv:2612.17292",
+      "type": "arxiv",
+      "title": "Sparse halves above one third",
+      "authors": [
+        {
+          "name": "Cesar Bispo"
+        },
+        {
+          "name": "Walner Mendonça",
+          "facultyId": "walner-mendonca"
+        },
+        {
+          "name": "Guilherme Oliveira Mota",
+          "facultyId": "guilherme-mota"
+        }
+      ],
+      "faculty": [
+        "guilherme-mota",
+        "walner-mendonca"
+      ],
+      "url": "https://arxiv.org/abs/2612.17292",
+      "year": 2026
+    },
+    {
+      "id": "arxiv:2612.15401",
+      "type": "arxiv",
+      "title": "Size-Ramsey for bounded-degree graphs via containers",
+      "authors": [
+        {
+          "name": "Marcelo Campos",
+          "facultyId": "marcelo-campos"
+        },
+        {
+          "name": "Gabriel Dahia"
+        },
+        {
+          "name": "João Pedro Marciano"
+        },
+        {
+          "name": "Guilherme O. Mota",
+          "facultyId": "guilherme-mota"
+        }
+      ],
+      "faculty": [
+        "guilherme-mota",
+        "marcelo-campos"
+      ],
+      "url": "https://arxiv.org/abs/2612.15401",
+      "year": 2026
+    },
+    {
+      "id": "arxiv:2612.11595",
+      "type": "arxiv",
+      "title": "Universality in random graphs via containers",
+      "authors": [
+        {
+          "name": "Marcelo Campos",
+          "facultyId": "marcelo-campos"
+        },
+        {
+          "name": "Patrick Morris"
+        },
+        {
+          "name": "Robert Morris",
+          "facultyId": "rob-morris"
+        },
+        {
+          "name": "Oliver Riordan"
+        }
+      ],
+      "faculty": [
+        "marcelo-campos",
+        "rob-morris"
+      ],
+      "url": "https://arxiv.org/abs/2612.11595",
+      "year": 2026
+    },
+    {
+      "id": "arxiv:2612.07914",
+      "type": "arxiv",
+      "title": "Containers meets Park--Pham",
+      "authors": [
+        {
+          "name": "Marcelo Campos",
+          "facultyId": "marcelo-campos"
+        },
+        {
+          "name": "Xinbu Cheng"
+        }
+      ],
+      "faculty": [
+        "marcelo-campos"
+      ],
+      "url": "https://arxiv.org/abs/2612.07914",
+      "year": 2026
+    },
     {
       "id": "arxiv:2611.06886",
       "type": "arxiv",
@@ -1787,7 +1884,9 @@
         "simon-griffiths"
       ],
       "url": "https://arxiv.org/abs/2310.11661",
-      "year": 2023
+      "year": 2023,
+      "doi": "10.1002/rsa.70096",
+      "venue": "Random Structures & Algorithms 69 (2026), e70096"
     },
     {
       "id": "arxiv:2309.14197",
@@ -4016,7 +4115,9 @@
         "rob-morris"
       ],
       "url": "https://arxiv.org/abs/1904.11478",
-      "year": 2019
+      "year": 2019,
+      "doi": "10.1215/00127094-2020-0054",
+      "venue": "Duke Mathematical Journal 170 (2021), 881–907"
     },
     {
       "id": "arxiv:1904.04806",
