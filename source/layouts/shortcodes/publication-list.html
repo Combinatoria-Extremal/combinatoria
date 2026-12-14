@@ -1,6 +1,10 @@
 {{- $en := eq .Page.Lang "en" -}}
 {{- $community := partialCached "community-data.html" site -}}
 {{- $catalog := $community.publications -}}
+{{- $graduates := partialCached "publication-graduates.html" $community.history -}}
+{{- $aliases := index site.Data "collaboration-aliases" -}}
+{{- $facultyLabel := cond $en "Faculty" "Docentes" -}}
+{{- $graduateLabel := cond $en "Graduates" "Estudantes formados" -}}
 {{- $taxonomy := index site.Data "publication-topics" -}}
 {{- $topicIndex := index site.Data "publication-topic-index" -}}
 {{- $papers := sort $catalog.papers "year" "desc" -}}
@@ -12,7 +16,11 @@
 <script src="{{ "js/publications.js" | relURL }}?v={{ printf "%.12s" (readFile "static/js/publications.js" | sha256) }}" defer></script>
 <div class="publication-catalogue" data-lang="{{ .Page.Lang }}">
 <div class="modern-box">
-  {{ if $en }}Our catalogue contains a total of <b>{{ len $papers }} papers</b> by faculty members of our community.<br>Community members’ names are highlighted in blue.{{ else }}Nosso catálogo reúne um total de <b>{{ len $papers }} artigos</b> de docentes da comunidade.<br>Os nomes dos membros da comunidade estão destacados em azul.{{ end }}<br><br>
+  {{ if $en }}Our catalogue contains a total of <b>{{ len $papers }} papers</b> by faculty members of our community.{{ else }}Nosso catálogo reúne um total de <b>{{ len $papers }} artigos</b> de docentes da comunidade.{{ end }}
+  <div class="publication-legend">
+    <span id="faculty-key" class="publication-member">{{ $facultyLabel }}</span>
+    <span id="graduate-key" class="publication-graduate">{{ $graduateLabel }}</span>
+  </div>
   <a href="{{ "coautorias/" | relLangURL }}">{{ if $en }}Explore the coauthorship network and country globe{{ else }}Explorar a rede de coautorias e o globo por país{{ end }}</a><br><br>
   {{ if $en }}Last updated: {{ time.Format "January 2, 2006" $catalog.updated }}.{{ else }}Última atualização: {{ time.Format "02/01/2006" $catalog.updated }}.{{ end }}
 </div>
@@ -65,7 +73,18 @@
       {{- $topics := (index $topicIndex.papers $paper.id).topics -}}
       <p class="publication-entry" data-publication-id="{{ $paper.id }}" data-publication-type="{{ $paper.type }}" data-year="{{ $paper.year }}" data-topics="{{ delimit $topics " " }}" data-bibtex="{{ partial "publication-reference.html" $paper }}">
         <span class="publication-number">{{ sub (len $papers) $index }}.</span> <strong><a href="{{ $paper.url }}">{{ with $paper.titleHtml }}{{ . | safeHTML }}{{ else }}{{ $paper.title }}{{ end }}</a></strong><br>
-        <em>{{ range $authorIndex, $author := $paper.authors }}{{ if $authorIndex }}, {{ end }}{{ if $author.facultyId }}<span class="publication-member" data-faculty-id="{{ $author.facultyId }}">{{ $author.name }}</span>{{ else }}{{ $author.name }}{{ end }}{{ end }}</em>
+        <em>{{- range $authorIndex, $author := $paper.authors -}}
+          {{- if $authorIndex }}, {{ end -}}
+          {{- $name := default $author.name (index $aliases $author.name) -}}
+          {{- $graduate := index $graduates $name -}}
+          {{- if $author.facultyId -}}
+            <span class="publication-member" data-faculty-id="{{ $author.facultyId }}" aria-describedby="faculty-key" title="{{ if $en }}Faculty member{{ else }}Docente{{ end }}">{{ $author.name }}</span>
+          {{- else if $graduate -}}
+            <span class="publication-graduate" data-graduate-id="{{ $graduate.id }}" aria-describedby="graduate-key" title="{{ $graduate.name }} · {{ $graduateLabel }}">{{ $author.name }}</span>
+          {{- else -}}
+            {{ $author.name }}
+          {{- end -}}
+        {{- end -}}</em>
         {{- with $paper.venue }}<br><span class="publication-venue">{{ . }}</span>{{ end -}}
       </p>
     {{- end -}}

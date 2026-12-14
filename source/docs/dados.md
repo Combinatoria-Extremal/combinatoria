@@ -104,6 +104,12 @@ Se um trabalho do arXiv for publicado em periódico, complete **o registro exist
 
 Se houver uma referência revista, acrescente em `bibliography.json` uma entrada cuja chave seja o ID do artigo. Sem essa entrada, o BibTeX é gerado automaticamente. Não é necessário consultar serviços externos para compilar o site, e o comando de atualização não faz buscas automáticas no arXiv ou MathSciNet.
 
+## Identificar estudantes formados em Artigos
+
+A legenda usa as titulações concluídas da seção **Estudantes formados** de Membros, incluindo coorientações. O destaque de docente tem prioridade quando a pessoa também é egressa. Um registro exclusivamente de pós-doutorado não dá destaque de egresso.
+
+O site consulta o nome da rede de coautorias após aplicar `data/collaboration-aliases.json`. Quando ele coincide com o nome de uma pessoa titulada em `history.json`, o destaque é automático. Para uma assinatura abreviada, confira a identidade e associe o nome usado na rede ao `personId` da titulação em `data/graduate-signatures.json`. A grafia original da assinatura é preservada nos artigos e no BibTeX.
+
 ## Consultar e atualizar a rede de coautorias
 
 Em `/coautorias/`, cada ligação une um docente ativo a outro autor de um artigo do catálogo. O mesmo artigo pode pertencer a várias ligações. No total de um pesquisador, ele conta uma vez. As grafias equivalentes ficam em `data/collaboration-aliases.json`. O comando habitual de atualização reconstrói `data/collaboration-network.json` com os autores, os pares, suas contagens e os IDs dos artigos.

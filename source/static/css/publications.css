@@ -204,6 +204,37 @@
   color: var(--site-accent);
 }
 
+.publication-graduate {
+  color: #00668e;
+}
+
+:root[data-theme="dark"] .publication-graduate {
+  color: #53e1f9;
+}
+
+.publication-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 22px;
+  margin: 10px 0 20px;
+  font-size: .9em;
+  font-weight: 600;
+}
+
+.publication-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.publication-legend span::before {
+  content: "";
+  width: .65em;
+  height: .65em;
+  border-radius: 50%;
+  background: currentColor;
+}
+
 .publication-year-nav a:hover,
 .publication-year-nav a:focus-visible {
   background: var(--site-accent-soft);

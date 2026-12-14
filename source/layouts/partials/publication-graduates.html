@@ -1,0 +1,25 @@
+{{- /* Use the same completed degrees as Members, including co-supervision. */ -}}
+{{- $degrees := slice -}}
+{{- range .degrees -}}{{- $degrees = $degrees | append .personId -}}{{- end -}}
+{{- $byID := dict -}}
+{{- $byName := dict -}}
+{{- range .people -}}
+  {{- if in $degrees .id -}}
+    {{- $byID = merge $byID (dict .id .) -}}
+    {{- with index $byName .name -}}
+      {{- errorf "Ambiguous graduate name in history.json: %s" .name -}}
+    {{- end -}}
+    {{- $byName = merge $byName (dict .name .) -}}
+  {{- end -}}
+{{- end -}}
+{{- range $signature, $id := index site.Data "graduate-signatures" -}}
+  {{- $person := index $byID $id -}}
+  {{- if not $person -}}
+    {{- errorf "graduate-signatures.json: no completed degree for %s (%s)" $signature $id -}}
+  {{- else if and (isset $byName $signature) (ne (index $byName $signature).id $id) -}}
+    {{- errorf "graduate-signatures.json: ambiguous signature %s" $signature -}}
+  {{- else -}}
+    {{- $byName = merge $byName (dict $signature $person) -}}
+  {{- end -}}
+{{- end -}}
+{{- return $byName -}}
