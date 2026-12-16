@@ -5,14 +5,14 @@ draft: false
 hideMeta: true
 ---
 
-**Dates:** January 18–29, 2027  
+**Dates:** January 20–29, 2027\
 **Location:** IMPA, Rio de Janeiro, Brazil
 
 ## Description
 
-The **2nd Friends in Brazilian Extremal Combinatorics (FBEC)** will bring together faculty working in Extremal Combinatorics and graduate students for two weeks of collaborative work on open problems in Extremal Combinatorics. The event will also include discussions of the community’s future events, books and research projects.
+The **2nd Friends in Brazilian Extremal Combinatorics (FBEC)** will bring together faculty working in Extremal Combinatorics and graduate students to work together on open problems in Extremal Combinatorics. The event will also include discussions of the community’s future events, books and research projects.
 
-Most of the programme will be devoted to work in small groups, formed around the problems and interests presented at the start of the meeting. Brief talks, where useful to the discussions, and progress reports will allow participants to exchange ideas and adjust the direction of their work over the two weeks.
+Most of the programme will be devoted to work in small groups, formed around the problems and interests presented at the start of the meeting. Brief talks, where useful to the discussions, and progress reports will allow participants to exchange ideas and adjust the direction of their work throughout the meeting.
 
 ## Organisers
 
@@ -26,20 +26,18 @@ The list of participants will be announced later.
 
 ## Preliminary programme
 
-The meeting will consist of two weeks of collaborative research, with extended blocks of group work and joint sessions to share problems, obstacles and progress. The programme may be adjusted to participants’ interests.
+The meeting will include eight days of research, with extended blocks of group work and joint sessions to share problems, obstacles and progress. The programme may be adjusted to participants’ interests.
 
 **Hours:** 10:00–12:30 and 14:00–16:00, Brasília time (UTC−3). **Lunch break:** 12:30–14:00.
 
-### Week 1 — January 18–22
+### Week 1 — January 20–22
 
 Presentation of problems, formation of working groups and development of initial approaches.
 
 {{< fbec-programme label="Week one programme" >}}
 | Day | Morning · 10:00–12:30 | Afternoon · 14:00–16:00 |
 | :-- | :-- | :-- |
-| Monday<br>18 Jan | **Welcome and problem session.** Brief presentations and formation of working groups. | **Group research.** |
-| Tuesday<br>19 Jan | **Group research.** | **Group research.** |
-| Wednesday<br>20 Jan | **Group research.** | **Group research.** |
+| Wednesday<br>20 Jan | **Welcome and problem session.** Brief presentations and formation of working groups. | **Group research.** |
 | Thursday<br>21 Jan | **Group research.** | **Group research.** |
 | Friday<br>22 Jan | **Progress reports.** Short presentations followed by joint discussion. | **Group research and planning.** |
 {{< /fbec-programme >}}

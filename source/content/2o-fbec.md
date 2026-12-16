@@ -5,14 +5,14 @@ draft: false
 hideMeta: true
 ---
 
-**Datas:** 18 a 29 de janeiro de 2027  
+**Datas:** 20 a 29 de janeiro de 2027\
 **Local:** IMPA, Rio de Janeiro, RJ, Brasil
 
 ## Descrição
 
-O **2º Friends in Brazilian Extremal Combinatorics (FBEC)** reunirá docentes que atuam em Combinatória Extremal e alunos de pós-graduação para duas semanas de trabalho colaborativo em problemas abertos de Combinatória Extremal. No evento também serão discutidos os futuros eventos, livros e projetos de pesquisa da comunidade.
+O **2º Friends in Brazilian Extremal Combinatorics (FBEC)** reunirá docentes que atuam em Combinatória Extremal e alunos de pós-graduação para investigar em conjunto problemas abertos de Combinatória Extremal. No evento também serão discutidos os futuros eventos, livros e projetos de pesquisa da comunidade.
 
-A maior parte da programação será dedicada ao trabalho em pequenos grupos, formados a partir dos problemas e interesses apresentados no início do encontro. Exposições breves, quando úteis às discussões, e relatos de progresso permitirão compartilhar ideias e ajustar os rumos do trabalho ao longo das duas semanas.
+A maior parte da programação será dedicada ao trabalho em pequenos grupos, formados a partir dos problemas e interesses apresentados no início do encontro. Exposições breves, quando úteis às discussões, e relatos de progresso permitirão compartilhar ideias e ajustar os rumos do trabalho ao longo do encontro.
 
 ## Organização
 
@@ -26,20 +26,18 @@ A lista de participantes será divulgada posteriormente.
 
 ## Programação preliminar
 
-O encontro terá duas semanas de pesquisa colaborativa, com longos blocos de trabalho em grupos e sessões conjuntas para compartilhar problemas, dificuldades e avanços. A programação poderá ser ajustada aos interesses dos participantes.
+O encontro terá oito dias de pesquisa colaborativa, com longos blocos de trabalho em grupos e sessões conjuntas para compartilhar problemas, dificuldades e avanços. A programação poderá ser ajustada aos interesses dos participantes.
 
 **Horários:** 10h–12h30 e 14h–16h, no horário de Brasília (UTC−3). **Intervalo para almoço:** 12h30–14h.
 
-### Semana 1 — 18 a 22 de janeiro
+### Semana 1 — 20 a 22 de janeiro
 
 Apresentação de problemas, formação dos grupos e desenvolvimento das primeiras abordagens.
 
 {{< fbec-programme label="Programação da primeira semana" >}}
 | Dia | Manhã · 10h–12h30 | Tarde · 14h–16h |
 | :-- | :-- | :-- |
-| Segunda<br>18/01 | **Abertura e sessão de problemas.** Apresentações breves e formação dos grupos de trabalho. | **Pesquisa em grupos.** |
-| Terça<br>19/01 | **Pesquisa em grupos.** | **Pesquisa em grupos.** |
-| Quarta<br>20/01 | **Pesquisa em grupos.** | **Pesquisa em grupos.** |
+| Quarta<br>20/01 | **Abertura e sessão de problemas.** Apresentações breves e formação dos grupos de trabalho. | **Pesquisa em grupos.** |
 | Quinta<br>21/01 | **Pesquisa em grupos.** | **Pesquisa em grupos.** |
 | Sexta<br>22/01 | **Relatos de progresso.** Apresentações breves, seguidas de discussão conjunta. | **Pesquisa em grupos e planejamento.** |
 {{< /fbec-programme >}}
